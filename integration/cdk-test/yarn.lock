@@ -2080,10 +2080,10 @@
   resolved "https://registry.npmjs.org/@protobufjs/utf8/-/utf8-1.1.0.tgz"
   integrity sha512-Vvn3zZrhQZkkBE8LSuW3em98c0FwgO4nxzv6OdSxPKJIEKY2bGbHn+mhGIPerzI4twdxaP8/0+06HBpwf345Lw==
 
-"@pulumi/aws-native@1.86.0":
-  version "1.86.0"
-  resolved "https://registry.yarnpkg.com/@pulumi/aws-native/-/aws-native-1.86.0.tgz#7f8c1b630ba5757acb74c1e537e5ad69186a7872"
-  integrity sha512-nAB2mOEmT/Lmzpg0b3yOAjD+aEOOALl3aAIejKN3o9HfQDASTDdpUpMVgUL9ZXgBEavRdhkMgORs6m2vZ9Z3Gg==
+"@pulumi/aws-native@1.89.0":
+  version "1.89.0"
+  resolved "https://registry.yarnpkg.com/@pulumi/aws-native/-/aws-native-1.89.0.tgz#9ecaab2b5d45ee838b9973679355cb8288e9e876"
+  integrity sha512-zdV2wTbFJCUZr7WCpVkRhQ1dDQ3Zza/HMRwxDd85nD2J2k143k/1Q+F3svh4NLEYj9SysX19LR8Vq5h6X8WDhg==
   dependencies:
     "@pulumi/pulumi" "^3.269.0"
 
