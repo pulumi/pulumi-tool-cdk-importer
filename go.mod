@@ -10,7 +10,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/eventbridge v1.45.15
 	github.com/aws/aws-sdk-go-v2/service/sts v1.45.0
 	github.com/pkg/errors v0.9.1
-	github.com/pulumi/providertest v0.8.0
+	github.com/pulumi/providertest v0.9.0
 	github.com/pulumi/pulumi-aws-native/provider v1.11.0
 	github.com/pulumi/pulumi-go-provider v0.26.0
 	github.com/stretchr/testify v1.12.1
