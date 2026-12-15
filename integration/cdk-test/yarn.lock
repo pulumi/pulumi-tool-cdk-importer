@@ -2087,10 +2087,10 @@
   dependencies:
     "@pulumi/pulumi" "^3.269.0"
 
-"@pulumi/aws@7.57.0":
-  version "7.57.0"
-  resolved "https://registry.yarnpkg.com/@pulumi/aws/-/aws-7.57.0.tgz#224cac3234d078c707a0ad4246c623fe244fcebf"
-  integrity sha512-dx+I+yLmU0sQuw+w4oe941skOHNeNa7WgU0UXWMuSmeUPMePlfHM/09MNC+VdsbDUGBfQyMYOLyCmqT3H5U8TA==
+"@pulumi/aws@7.58.0":
+  version "7.58.0"
+  resolved "https://registry.yarnpkg.com/@pulumi/aws/-/aws-7.58.0.tgz#86ee774edeaa47cd1bc8801a9cbf6f9b3e8dddf7"
+  integrity sha512-1zfd3TlEs7c0iMCy51zpeGejYEmHKR6q9qWXwCitonNTU3xbqXs4F0NYpg0AYvMqLTZv5YkV80pgsDUZrOf/vw==
   dependencies:
     "@pulumi/pulumi" "^3.269.0"
     mime "^2.0.0"
